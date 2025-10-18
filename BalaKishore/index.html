@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banoth Bala Kishore - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header id="navbar">
+        <nav class="container">
+            <a href="#" class="logo">Bala Kishore</a>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <!-- Professional photo/avatar goes here -->
+                <div class="profile-pic-placeholder">
+                    <img src="balapic.jpg" alt="Banoth Bala Kishore">
+                    <!-- Image will be inserted here -->
+                </div>
+                <h1>Hi, I’m Banoth Bala Kishore</h1>
+                <p>Computer Science Student | Aspiring Software Developer | Frontend Enthusiast |Python with DSA Learner.</p>
+                <a href="#projects" class="btn">View My Work</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-grid">
+                <div class="education">
+                    <h3>Education</h3>
+                    <ul>
+                        <li>●B.Tech CSE (Ongoing) – Chaitanya Bharathi Institute of Technology, Hyderabad</li>
+                        <li>●Intermediate (2024) – Vishwa Chaitanya Junior College, Tarnaka (Marks: 637)</li>
+                        <li>●10th (2022) – TTWERS, Maripeda (CGPA: 8.2)</li>
+                    </ul>
+                </div>
+                <div class="skills-interests">
+                    <h3>Skills</h3>
+                    <div class="skills-list">
+                        <span>C/C++</span>
+                        <span>Python</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Java</span>
+                        <span>DSA</span>
+                        <span>Frontend Development</span>
+                        <span>Graphic Design</span>
+                    </div>
+                    <h3>Interests</h3>
+                    <p>Learning new tech, solving problems, and designing creative solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="project-grid">
+        
+                <div class="project-card">
+                    <h3>Personal Portfolio Website</h3>
+                    <p>Designed and built my own portfolio website using HTML, CSS, and JavaScript to showcase my skills, projects, and achievements. The site is responsive and highlights my frontend development abilities.</p>
+                    <a href="#" class="project-link">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="project-card">
+                    <h3>Ai Career Mentor </h3>
+                    <p>I created an AI-based website using HTML, CSS, and JavaScript that acts like a smart mentor — helping students choose the right career based on their interests and goals. My aim was to make career guidance fun and interactive using AI.</p>
+                    <a href="#" class="project-link">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Add more project cards here -->
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="achievements-section">
+        <div class="container">
+            <h2>Achievements</h2>
+            <ul class="achievements-list">
+                <li>Google Cloud Gen AI Exchange Hackathon (Prototype Refinement phase)</li>
+                <li>Google Solution Challenge participant</li>
+                <li>Adobe Hackathon participant</li>
+                <li>Merit Certificate in C++</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <form class="contact-form">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+            <div class="social-links">
+                <a href="mailto:balakishorebanoth2@gmail.com" target="_blank"><i class="fas fa-envelope"></i> Gmail</a>
+                <a href="https://www.linkedin.com/in/balakishore-banoth-663910278?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="https://github.com/Balakishore-16" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Banoth Bala Kishore | Built with ❤️ using HTML, CSS & JavaScript</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script>
+      (function() {
+        emailjs.init("PZahxLyyqI4TGg92h"); // 🔹 Replace with your EmailJS Public Key
+      })();
+
+      document.getElementById('contact-form').addEventListener('submit', function(event) {
+        event.preventDefault();
+
+        emailjs.sendForm('service_4skf1f3', 'template_aspkat2', this)
+          .then(function() {
+            document.getElementById('form-status').innerHTML = "✅ Message sent successfully!";
+          }, function(error) {
+            document.getElementById('form-status').innerHTML = "❌ Failed to send message. Try again.";
+          });
+      });
+    </script>
+</body>
+</html>
